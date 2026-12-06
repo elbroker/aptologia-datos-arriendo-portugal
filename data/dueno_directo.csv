@@ -1,0 +1,5 @@
+lugar,operacion,grupo,n,mediana_local,moneda,pais,estudio_url,periodo
+Lisboa (Portugal),alquiler,dueno_directo,38,2050,EUR,Portugal,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,resto,795,1800,EUR,Portugal,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-lisboa-portugal,diciembre de 2026
+Portugal,alquiler,dueno_directo,83,1850,EUR,Portugal,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,resto,2359,1490,EUR,Portugal,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-portugal,diciembre de 2026

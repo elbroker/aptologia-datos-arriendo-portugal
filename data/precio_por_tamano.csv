@@ -1,0 +1,14 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+Lisboa (Portugal),alquiler,<40,54,1100,37,1191,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,40-69,253,1400,26,1515,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,70-99,220,1800,21,1948,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,100-149,223,2300,20,2490,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,150+,70,4100,21,4438,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-lisboa-portugal,diciembre de 2026
+Porto (Portugal),alquiler,40-69,48,1025,21,1110,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-portugal,diciembre de 2026
+Porto (Portugal),alquiler,70-99,32,1300,15,1407,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-portugal,diciembre de 2026
+Porto (Portugal),alquiler,100-149,36,1600,14,1732,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-porto-portugal,diciembre de 2026
+Portugal,alquiler,<40,119,1000,29,1082,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,40-69,598,1200,22,1299,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,70-99,728,1400,17,1515,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,100-149,700,1800,16,1948,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,150+,280,2825,14,3058,EUR,Portugal,https://www.aptologia.com/estudios/precio-por-tamano-alquiler-portugal,diciembre de 2026

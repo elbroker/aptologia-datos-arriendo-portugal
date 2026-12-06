@@ -1,0 +1,46 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+"Algés, Linda-a-Velha e Cruz Quebrada-Dafundo, Oeiras (Portugal)",alquiler,todos,31,2000,1500.0,3025.0,2165,22.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-alges-linda-a-velha-e-cruz-quebrada-dafundo-oeiras-portugal,diciembre de 2026
+"Algés, Linda-a-Velha e Cruz Quebrada-Dafundo, Oeiras (Portugal)",alquiler,Apartamentos,31,2000,,,2165,22.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-alges-linda-a-velha-e-cruz-quebrada-dafundo-oeiras-portugal,diciembre de 2026
+"Alvalade, Lisboa (Portugal)",alquiler,todos,59,1950,1500.0,2300.0,2111,21.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-alvalade-lisboa-portugal,diciembre de 2026
+"Alvalade, Lisboa (Portugal)",alquiler,Apartamentos,57,1950,,,2111,21.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-alvalade-lisboa-portugal,diciembre de 2026
+"Areeiro, Lisboa (Portugal)",alquiler,todos,36,1900,1688.0,2250.0,2057,21.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-areeiro-lisboa-portugal,diciembre de 2026
+"Areeiro, Lisboa (Portugal)",alquiler,Apartamentos,36,1900,,,2057,21.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-areeiro-lisboa-portugal,diciembre de 2026
+"Arroios, Lisboa (Portugal)",alquiler,todos,60,1700,1450.0,2213.0,1840,25.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-arroios-lisboa-portugal,diciembre de 2026
+"Arroios, Lisboa (Portugal)",alquiler,Apartamentos,58,1725,,,1867,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-arroios-lisboa-portugal,diciembre de 2026
+"Avenidas Novas, Lisboa (Portugal)",alquiler,todos,81,2000,1550.0,2900.0,2165,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-avenidas-novas-lisboa-portugal,diciembre de 2026
+"Avenidas Novas, Lisboa (Portugal)",alquiler,Apartamentos,80,2000,,,2165,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-avenidas-novas-lisboa-portugal,diciembre de 2026
+"Campo de Ourique, Lisboa (Portugal)",alquiler,todos,35,1750,1500.0,2300.0,1894,26.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-de-ourique-lisboa-portugal,diciembre de 2026
+"Campo de Ourique, Lisboa (Portugal)",alquiler,Apartamentos,34,1775,,,1921,,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-campo-de-ourique-lisboa-portugal,diciembre de 2026
+"Carcavelos e Parede, Cascais (Portugal)",alquiler,todos,50,1575,1400.0,2638.0,1705,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-carcavelos-e-parede-cascais-portugal,diciembre de 2026
+"Carcavelos e Parede, Cascais (Portugal)",alquiler,Apartamentos,44,1550,,,1678,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-carcavelos-e-parede-cascais-portugal,diciembre de 2026
+"Cascais e Estoril, Cascais (Portugal)",alquiler,todos,72,2500,1900.0,3825.0,2706,25.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cascais-e-estoril-cascais-portugal,diciembre de 2026
+"Cascais e Estoril, Cascais (Portugal)",alquiler,Apartamentos,51,2300,,,2490,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cascais-e-estoril-cascais-portugal,diciembre de 2026
+Cascais (Portugal),alquiler,todos,152,2100,1500.0,3110.0,2273,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cascais-portugal,diciembre de 2026
+Cascais (Portugal),alquiler,Apartamentos,118,1800,,,1948,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cascais-portugal,diciembre de 2026
+Cascais (Portugal),alquiler,Casas,32,4500,,,4871,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cascais-portugal,diciembre de 2026
+"Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto (Portugal)",alquiler,todos,55,1100,965.0,1450.0,1191,20.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cedofeita-santo-ildefonso-se-miragaia-sao-nicolau-e-vitoria-porto-portugal,diciembre de 2026
+"Cedofeita, Santo Ildefonso, Sé, Miragaia, São Nicolau e Vitória, Porto (Portugal)",alquiler,Apartamentos,43,1250,,,1353,18.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-cedofeita-santo-ildefonso-se-miragaia-sao-nicolau-e-vitoria-porto-portugal,diciembre de 2026
+"Estrela, Lisboa (Portugal)",alquiler,todos,46,1990,1550.0,2986.0,2154,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-estrela-lisboa-portugal,diciembre de 2026
+"Estrela, Lisboa (Portugal)",alquiler,Apartamentos,44,1990,,,2154,24.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-estrela-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,todos,833,1800,1400.0,2300.0,1948,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-lisboa-portugal,diciembre de 2026
+Lisboa (Portugal),alquiler,Apartamentos,797,1800,,,1948,22.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-lisboa-portugal,diciembre de 2026
+"Lumiar, Lisboa (Portugal)",alquiler,todos,56,1775,1450.0,2013.0,1921,18.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-lumiar-lisboa-portugal,diciembre de 2026
+"Lumiar, Lisboa (Portugal)",alquiler,Apartamentos,56,1775,,,1921,18.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-lumiar-lisboa-portugal,diciembre de 2026
+"Oeiras e São Julião da Barra, Paço de Arcos e Caxias, Oeiras (Portugal)",alquiler,todos,49,2100,1600.0,2500.0,2273,20.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-oeiras-e-sao-juliao-da-barra-paco-de-arcos-e-caxias-oeiras-portugal,diciembre de 2026
+"Oeiras e São Julião da Barra, Paço de Arcos e Caxias, Oeiras (Portugal)",alquiler,Apartamentos,45,1900,,,2057,19.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-oeiras-e-sao-juliao-da-barra-paco-de-arcos-e-caxias-oeiras-portugal,diciembre de 2026
+"Parque das Nações, Lisboa (Portugal)",alquiler,todos,40,2275,1937.0,2800.0,2463,22.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-parque-das-nacoes-lisboa-portugal,diciembre de 2026
+"Parque das Nações, Lisboa (Portugal)",alquiler,Apartamentos,39,2300,,,2490,22.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-parque-das-nacoes-lisboa-portugal,diciembre de 2026
+"Penha de França, Lisboa (Portugal)",alquiler,todos,31,1350,1200.0,1565.0,1461,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-penha-de-franca-lisboa-portugal,diciembre de 2026
+Porto (Portugal),alquiler,todos,142,1265,992.0,1588.0,1369,18.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-portugal,diciembre de 2026
+Porto (Portugal),alquiler,Apartamentos,114,1300,,,1407,17.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-porto-portugal,diciembre de 2026
+Portugal,alquiler,todos,2442,1500,1150.0,2000.0,1624,18.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,Apartamentos,2056,1500,,,1624,18.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,Casas,317,1675,,,1813,13.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-portugal,diciembre de 2026
+Portugal,alquiler,Estudios y apartaestudios,69,1000,,,1082,25.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-portugal,diciembre de 2026
+"Santa Maria Maior, Lisboa (Portugal)",alquiler,todos,36,1800,1388.0,2150.0,1948,26.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-maria-maior-lisboa-portugal,diciembre de 2026
+"Santa Maria Maior, Lisboa (Portugal)",alquiler,Apartamentos,34,1800,,,1948,26.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-santa-maria-maior-lisboa-portugal,diciembre de 2026
+"Santo António, Lisboa (Portugal)",alquiler,todos,63,3100,2275.0,4725.0,3356,33.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-antonio-lisboa-portugal,diciembre de 2026
+"Santo António, Lisboa (Portugal)",alquiler,Apartamentos,58,3050,,,3302,33.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-santo-antonio-lisboa-portugal,diciembre de 2026
+"São Domingos de Benfica, Lisboa (Portugal)",alquiler,todos,50,1600,1400.0,2100.0,1732,20.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-domingos-de-benfica-lisboa-portugal,diciembre de 2026
+"São Domingos de Benfica, Lisboa (Portugal)",alquiler,Apartamentos,49,1600,,,1732,20.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-domingos-de-benfica-lisboa-portugal,diciembre de 2026
+"São Vicente, Lisboa (Portugal)",alquiler,todos,30,1325,1185.0,1775.0,1434,23.0,EUR,Portugal,https://www.aptologia.com/estudios/indice-precios-alquiler-sao-vicente-lisboa-portugal,diciembre de 2026

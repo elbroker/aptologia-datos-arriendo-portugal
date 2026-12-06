@@ -1,0 +1,3 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Lisboa (Portugal),alquiler,108,4,2,6,87.96,100,Portugal,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-lisboa-portugal,diciembre de 2026
+Portugal,alquiler,367,4,1,6,87.74,100,Portugal,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-portugal,diciembre de 2026
